@@ -20,6 +20,7 @@ description = "Julia registry for RunToSolve julia packages"
 38d688ed-b352-4089-95be-06ce88699eb3 = { name = "RescaleScripts", path = "R/RescaleScripts" }
 3af0a89e-3553-4be3-bfd5-35d375a19f52 = { name = "Scottsdale", path = "S/Scottsdale" }
 3de819fd-b07e-4939-9fde-f678daf6906b = { name = "AbaqusBuilder", path = "A/AbaqusBuilder" }
+470091f4-0941-439e-9fa9-9a229264d11e = { name = "SurfaceContact", path = "S/SurfaceContact" }
 470f22c9-4779-42e6-a3b4-997a97e0d1e7 = { name = "DingConnectorUEL", path = "D/DingConnectorUEL" }
 4f2873d8-418d-4a23-a33c-c2fdbebf1db2 = { name = "TriShellFiniteElement", path = "T/TriShellFiniteElement" }
 4fe1d26c-ed4a-440c-8af1-698e8ebc367a = { name = "CCRoofPressures_OpenBuildings", path = "C/CCRoofPressures_OpenBuildings" }
