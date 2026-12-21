@@ -1,0 +1,3 @@
+name = "FastFEASolver"
+uuid = "c9345456-e2ff-43ed-bd80-626bbfabb1ef"
+repo = "https://github.com/runtosolve/FastFEASolver.jl.git"
