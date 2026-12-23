@@ -6,3 +6,6 @@ Tensors = "1.16.2-1"
 ["0.5-0"]
 SparseArrays = "1"
 StaticArrays = "1"
+
+["0.6-0"]
+ForwardDiff = ["0.10", "1"]
