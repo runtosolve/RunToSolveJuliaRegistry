@@ -62,6 +62,7 @@ d76ec1d2-1c36-4e46-9a41-90bb73a250b2 = { name = "RunMyFEA", path = "R/RunMyFEA" 
 e5713cf4-1a83-4860-95bf-b82253e75fb4 = { name = "CrossSectionGeometry", path = "C/CrossSectionGeometry" }
 ec1a422f-4e5c-49d2-8d10-a9864177de89 = { name = "Pinching4Model", path = "P/Pinching4Model" }
 edc4e472-2c16-4486-858c-86838dfb9b64 = { name = "SAMSCore", path = "S/SAMSCore" }
+efeb18ab-6a4a-4e13-92f7-f91726d62be2 = { name = "DingConnector", path = "D/DingConnector" }
 f25badfd-1de4-4a10-8062-211381391a00 = { name = "IntelliFrame", path = "I/IntelliFrame" }
 f4933341-f7dd-4bb2-b40b-c5759dce756a = { name = "TopHatDesigner", path = "T/TopHatDesigner" }
 f62c156c-76c5-4505-9990-675440343290 = { name = "cFSM", path = "C/cFSM" }

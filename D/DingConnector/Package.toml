@@ -1,0 +1,3 @@
+name = "DingConnector"
+uuid = "efeb18ab-6a4a-4e13-92f7-f91726d62be2"
+repo = "https://github.com/runtosolve/DingConnector.jl.git"
