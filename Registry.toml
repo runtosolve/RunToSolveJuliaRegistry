@@ -18,6 +18,7 @@ description = "Julia registry for RunToSolve julia packages"
 2ea43bc2-0fe6-4fd8-8336-285f989c2c93 = { name = "SteelDeckAPI", path = "S/SteelDeckAPI" }
 36b64f1b-83bf-4478-97ef-0e8c84cc1597 = { name = "OpenSectionBucklingAPI", path = "O/OpenSectionBucklingAPI" }
 38d688ed-b352-4089-95be-06ce88699eb3 = { name = "RescaleScripts", path = "R/RescaleScripts" }
+38e6d706-ddd9-4382-8b6b-c1aaadfeb3c9 = { name = "SolidFiniteElement", path = "S/SolidFiniteElement" }
 3af0a89e-3553-4be3-bfd5-35d375a19f52 = { name = "Scottsdale", path = "S/Scottsdale" }
 3de819fd-b07e-4939-9fde-f678daf6906b = { name = "AbaqusBuilder", path = "A/AbaqusBuilder" }
 470091f4-0941-439e-9fa9-9a229264d11e = { name = "SurfaceContact", path = "S/SurfaceContact" }
