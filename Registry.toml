@@ -40,6 +40,7 @@ description = "Julia registry for RunToSolve julia packages"
 8816d751-d931-4b1b-8c00-6f84a4aca6a5 = { name = "TrackSectionBuckling", path = "T/TrackSectionBuckling" }
 8b5721dd-6d21-4f06-a05c-d5e8b8c524b4 = { name = "PurlinLineAPI", path = "P/PurlinLineAPI" }
 8e77ad14-ffa2-4383-ba63-9109f971d658 = { name = "PlautBeamFiniteElement", path = "P/PlautBeamFiniteElement" }
+946ebb1b-1e6d-42d3-8462-eaae7924dd9e = { name = "LDPM", path = "L/LDPM" }
 9b36f528-c610-413a-8a0c-c354fc8dc317 = { name = "ACI216", path = "A/ACI216" }
 9d4c2b7e-5a31-4f8c-b6e2-7c0d1a3f5e91 = { name = "BucklingModeIdentification", path = "B/BucklingModeIdentification" }
 9f14a384-5833-4dcd-b020-8c10e4592f56 = { name = "SteelDeck", path = "S/SteelDeck" }
