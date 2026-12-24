@@ -1,0 +1,6 @@
+[0]
+Ferrite = "c061ca5d-56c9-439f-9c0e-210fe06d3992"
+LDPM = "946ebb1b-1e6d-42d3-8462-eaae7924dd9e"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SolidFiniteElement = "38e6d706-ddd9-4382-8b6b-c1aaadfeb3c9"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"

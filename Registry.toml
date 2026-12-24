@@ -21,6 +21,7 @@ description = "Julia registry for RunToSolve julia packages"
 38e6d706-ddd9-4382-8b6b-c1aaadfeb3c9 = { name = "SolidFiniteElement", path = "S/SolidFiniteElement" }
 3af0a89e-3553-4be3-bfd5-35d375a19f52 = { name = "Scottsdale", path = "S/Scottsdale" }
 3de819fd-b07e-4939-9fde-f678daf6906b = { name = "AbaqusBuilder", path = "A/AbaqusBuilder" }
+45364a8f-7ec0-4d2f-9252-5188adc842d2 = { name = "SteelConcreteBond", path = "S/SteelConcreteBond" }
 470091f4-0941-439e-9fa9-9a229264d11e = { name = "SurfaceContact", path = "S/SurfaceContact" }
 470f22c9-4779-42e6-a3b4-997a97e0d1e7 = { name = "DingConnectorUEL", path = "D/DingConnectorUEL" }
 4f2873d8-418d-4a23-a33c-c2fdbebf1db2 = { name = "TriShellFiniteElement", path = "T/TriShellFiniteElement" }
