@@ -33,6 +33,7 @@ description = "Julia registry for RunToSolve julia packages"
 6694c6e5-0e65-41ca-a2e3-80270abd1bf3 = { name = "ShowCUFSM", path = "S/ShowCUFSM" }
 6e1ff3fe-52ba-4718-9baa-43b124cc059a = { name = "ReadWriteFind", path = "R/ReadWriteFind" }
 720b0b74-7d22-47cf-9c9b-19f6078eb386 = { name = "PurlinLine", path = "P/PurlinLine" }
+72dcbc58-c0bb-4b3a-9d14-7f6f82944e4c = { name = "ConstitutiveModels", path = "C/ConstitutiveModels" }
 74a74c3a-221d-4cd1-a4eb-c3c8149e7592 = { name = "LinesCurvesNodes", path = "L/LinesCurvesNodes" }
 79be238d-76c4-453b-a7f7-71368c01feb5 = { name = "ThinWalledBeamColumn", path = "T/ThinWalledBeamColumn" }
 7d1aba0b-4bec-4876-8a4c-de311370e797 = { name = "InstaFrame", path = "I/InstaFrame" }

@@ -1,0 +1,6 @@
+[0]
+LinearAlgebra = "1"
+MakieCore = "0.7-0.10"
+StaticArrays = "1"
+Tensors = "1.16.0-1"
+julia = "1.10.0-1"
