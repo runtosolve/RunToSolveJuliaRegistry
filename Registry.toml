@@ -16,6 +16,7 @@ description = "Julia registry for RunToSolve julia packages"
 1de484bd-90ee-45b0-af4d-c2e7c0e744a2 = { name = "MWFRSRoofPressures_OpenBuildings", path = "M/MWFRSRoofPressures_OpenBuildings" }
 2cf2d5d9-e904-4f26-b7e7-5697fc87be9e = { name = "QuadShellFiniteElement", path = "Q/QuadShellFiniteElement" }
 2ea43bc2-0fe6-4fd8-8336-285f989c2c93 = { name = "SteelDeckAPI", path = "S/SteelDeckAPI" }
+30861b3b-dcdf-43f1-a1de-4aede7d14d08 = { name = "GenerateReport", path = "G/GenerateReport" }
 36b64f1b-83bf-4478-97ef-0e8c84cc1597 = { name = "OpenSectionBucklingAPI", path = "O/OpenSectionBucklingAPI" }
 38d688ed-b352-4089-95be-06ce88699eb3 = { name = "RescaleScripts", path = "R/RescaleScripts" }
 38e6d706-ddd9-4382-8b6b-c1aaadfeb3c9 = { name = "SolidFiniteElement", path = "S/SolidFiniteElement" }
